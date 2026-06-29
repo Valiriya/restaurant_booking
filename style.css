@@ -1,0 +1,332 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050505;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+    width: 90%;
+    margin: 20px auto;
+    min-height: 380px;
+    border-radius: 30px;
+    overflow: hidden;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('images/hero.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.small-hero {
+    min-height: 300px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-overlay h1 {
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.hero-overlay p {
+    font-size: 22px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px 36px;
+    border: 1px solid #d9d9d9;
+    color: #fff;
+    background: rgba(255,255,255,0.08);
+    font-size: 20px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.about {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding: 30px;
+    background: #050505;
+}
+
+.about-image img {
+    width: 360px;
+    border-radius: 20px;
+    display: block;
+}
+
+.about-text {
+    max-width: 600px;
+}
+
+.about-text h2 {
+    font-size: 48px;
+    margin-bottom: 25px;
+    font-weight: 400;
+}
+
+.about-text p {
+    font-size: 28px;
+    line-height: 1.5;
+}
+
+.gallery {
+    width: 90%;
+    margin: 40px auto;
+    padding: 35px;
+    border-radius: 30px;
+    background: #3c3c3c;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.gallery img {
+    width: 220px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.contacts {
+    width: 90%;
+    margin: 40px auto;
+    min-height: 300px;
+    border-radius: 30px;
+    overflow: hidden;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('images/contacts.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contacts-overlay {
+    text-align: center;
+    font-size: 32px;
+    line-height: 1.8;
+    padding: 40px;
+}
+
+.booking-section {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.booking-section h2 {
+    font-size: 48px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+.booking-form {
+    background: rgba(255,255,255,0.06);
+    border-radius: 30px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.booking-form input,
+.booking-form textarea {
+    width: 100%;
+    padding: 18px 20px;
+    border: none;
+    background: rgba(255,255,255,0.14);
+    color: white;
+    font-size: 22px;
+}
+
+.booking-form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder {
+    color: rgba(255,255,255,0.85);
+}
+
+.admin-login-box {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.error-message {
+    margin-top: 20px;
+    font-size: 22px;
+    color: #ff8a8a;
+    text-align: center;
+}
+
+.admin-section {
+    width: 95%;
+    margin: 40px auto;
+    color: #fff;
+}
+
+.admin-section h2 {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 30px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+    background: rgba(255,255,255,0.06);
+    border-radius: 24px;
+    padding: 20px;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1200px;
+}
+
+.admin-table th,
+.admin-table td {
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 14px 12px;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 16px;
+}
+
+.admin-table th {
+    background: rgba(255,255,255,0.08);
+    font-weight: 600;
+}
+
+.actions-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.status-form {
+    margin: 0;
+}
+
+.small-btn {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d9d9d9;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.small-btn:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+.cancel-btn {
+    border-color: #d98b8b;
+}
+
+.empty-message {
+    text-align: center;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.status-link-text {
+    margin-top: 10px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.status-link {
+    font-size: 20px;
+    color: #f5f5f5;
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+    padding-bottom: 4px;
+    transition: 0.3s;
+}
+
+.status-link:hover {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+.future-booking td {
+    background: rgba(76, 120, 84, 0.22) !important;
+}
+
+.current-booking td {
+    background: rgba(218, 148, 21, 0.29) !important;
+}
+
+.past-booking td {
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: rgba(255, 255, 255, 0.70) !important;
+}
+
+.cancelled-booking td {
+    background: rgba(128, 70, 70, 0.22) !important;
+    color: rgba(255,255,255,0.72) !important;
+}
+
+.admin-table tbody tr:hover td {
+    background: rgba(255, 255, 255, 0.10) !important;
+    transition: 0.2s;
+}
